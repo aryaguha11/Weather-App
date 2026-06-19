@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weatherly | Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h2 class="logo">Weatherly</h2>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#features">Features</a>
+      <a href="#weather">Search</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="badge">Live Weather Intelligence</p>
+
+        <h1>Beautiful weather updates for any city.</h1>
+
+        <p class="hero-text">
+          Search any city and get real-time temperature, condition, humidity,
+          wind speed and more through OpenWeatherMap API.
+        </p>
+
+        <div class="search-box" id="weather">
+          <input type="text" id="cityInput" placeholder="Enter city name..." />
+          <button onclick="getWeather()">Search</button>
+        </div>
+
+        <p class="loading" id="loading">Fetching weather data...</p>
+        <p class="error" id="errorMessage"></p>
+      </div>
+
+      <div class="weather-card">
+        <div class="card-header">
+          <div>
+            <p class="small-text" id="cardLabel">Weather Preview</p>
+            <h2 id="cityName">Search a city</h2>
+          </div>
+
+          <div class="weather-visual" id="emptyVisual">
+            <div class="sun"></div>
+            <div class="cloud"></div>
+          </div>
+
+          <img id="weatherIcon" class="weather-icon" src="" alt="Weather Icon" />
+        </div>
+
+        <div class="temperature" id="temperature">--°</div>
+
+        <p class="condition" id="condition">
+          Enter a city name to see live weather.
+        </p>
+
+        <div class="details">
+          <div class="detail-box">
+            <span>💧</span>
+            <p>Humidity</p>
+            <strong id="humidity">--</strong>
+          </div>
+
+          <div class="detail-box">
+            <span>🌬️</span>
+            <p>Wind Speed</p>
+            <strong id="windSpeed">--</strong>
+          </div>
+
+          <div class="detail-box">
+            <span>🌡️</span>
+            <p>Feels Like</p>
+            <strong id="feelsLike">--</strong>
+          </div>
+
+          <div class="detail-box">
+            <span>🧭</span>
+            <p>Pressure</p>
+            <strong id="pressure">--</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="feature-card">
+        <span>⚡</span>
+        <h3>Fast Search</h3>
+        <p>Instant weather lookup for global cities.</p>
+      </div>
+
+      <div class="feature-card">
+        <span>🌍</span>
+        <h3>Global Coverage</h3>
+        <p>Search weather data from cities around the world.</p>
+      </div>
+
+      <div class="feature-card">
+        <span>📱</span>
+        <h3>Responsive Design</h3>
+        <p>Looks clean on desktop, tablet and mobile.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with HTML, CSS, JavaScript and OpenWeatherMap API.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
